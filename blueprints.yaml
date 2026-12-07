@@ -1,7 +1,7 @@
 name: Shortcode Core
 slug: shortcode-core
 type: plugin
-version: 6.2.10
+version: 6.2.11
 description: "This plugin provides the core functionality for shortcode plugins"
 icon: code
 author:
@@ -30,52 +30,52 @@ form:
       fields:
         options:
           type: tab
-          title: Options
+          title: PLUGIN_SHORTCODE_CORE.TAB_OPTIONS
 
           fields:
             enabled:
               type: toggle
-              label: Plugin Enabled
+              label: PLUGIN_SHORTCODE_CORE.PLUGIN_ENABLED
               highlight: 1
               default: 1
               options:
-                1: Enabled
-                0: Disabled
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
               validate:
                 type: bool
 
             active:
               type: toggle
-              label: Activated
-              help: Site-Wide activation
+              label: PLUGIN_SHORTCODE_CORE.ACTIVE
+              help: PLUGIN_SHORTCODE_CORE.ACTIVE_HELP
               highlight: 1
               default: 1
               options:
-                1: Enabled
-                0: Disabled
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
               validate:
                 type: bool
 
             active_admin:
               type: toggle
-              label: Activated in Admin
+              label: PLUGIN_SHORTCODE_CORE.ACTIVE_ADMIN
               highlight: 1
               default: 1
               options:
-                1: Enabled
-                0: Disabled
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
               validate:
                 type: bool
 
             admin_pages_only:
               type: toggle
-              label: Admin Real-Pages Only
-              help: When activate, only process real-pages
+              label: PLUGIN_SHORTCODE_CORE.ADMIN_PAGES_ONLY
+              help: PLUGIN_SHORTCODE_CORE.ADMIN_PAGES_ONLY_HELP
               highlight: 1
               default: 1
               options:
-                1: Enabled
-                0: Disabled
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
               validate:
                 type: bool
 
@@ -83,8 +83,8 @@ form:
               type: select
               size: medium
               classes: fancy
-              label: Processor
-              help: Which built-in processor to use. Stack (fast and robust), Regular (robust reference), Regex (fast), WordPress (limited)
+              label: PLUGIN_SHORTCODE_CORE.PARSER
+              help: PLUGIN_SHORTCODE_CORE.PARSER_HELP
               options:
                   stack: StackParser
                   regular: RegularParser
@@ -93,101 +93,101 @@ form:
 
             custom_shortcodes:
               type: text
-              label: Custom Shortcodes Path
-              help: The path to a location where you store custom shortcode PHP classes.
+              label: PLUGIN_SHORTCODE_CORE.CUSTOM_SHORTCODES
+              help: PLUGIN_SHORTCODE_CORE.CUSTOM_SHORTCODES_HELP
               placeholder: '/user/custom/shortcodes'
               size: large
 
             exclude_default_shortcodes:
               type: array
-              label: Excluded Default Shortcodes
-              help: 'Built-in tags to leave switched off, one per row, without brackets (for example `fa`). An excluded tag is no longer parsed, so it renders as literal text. Only applies while the default shortcodes are on.'
+              label: PLUGIN_SHORTCODE_CORE.EXCLUDE_DEFAULT_SHORTCODES
+              help: PLUGIN_SHORTCODE_CORE.EXCLUDE_DEFAULT_SHORTCODES_HELP
               value_only: true
               placeholder_value: 'fa'
 
             css.notice_enabled:
               type: toggle
-              label: Enable Notice Shortcode CSS
-              help: Enable the default notice CSS by default. Disable if you want to use your own custom CSS.
+              label: PLUGIN_SHORTCODE_CORE.CSS_NOTICE_ENABLED
+              help: PLUGIN_SHORTCODE_CORE.CSS_NOTICE_ENABLED_HELP
               highlight: 1
               default: 1
               options:
-                1: Enabled
-                0: Disabled
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
               validate:
                 type: bool
 
             css.mark_enabled:
               type: toggle
-              label: Enable Mark Color CSS
-              help: Load the color classes used by `[mark class=blue]` (yellow, orange, red, pink, purple, blue, green and gray). Disable if you want to style the `mark-class-*` classes in your own CSS.
+              label: PLUGIN_SHORTCODE_CORE.CSS_MARK_ENABLED
+              help: PLUGIN_SHORTCODE_CORE.CSS_MARK_ENABLED_HELP
               highlight: 1
               default: 1
               options:
-                1: Enabled
-                0: Disabled
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
               validate:
                 type: bool
 
             fontawesome.load:
               type: toggle
-              label: Load Fontawesome Library
-              help: Used by the `safe-email` shortcode if your theme doesn't already load it
+              label: PLUGIN_SHORTCODE_CORE.FONTAWESOME_LOAD
+              help: PLUGIN_SHORTCODE_CORE.FONTAWESOME_LOAD_HELP
               highlight: 1
               default: 1
               options:
-                1: Enabled
-                0: Disabled
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
               validate:
                 type: bool
 
             fontawesome.url:
               type: text
-              label: Fontawesome URL
-              help: You can change the location of fontawesome by changing this URL
+              label: PLUGIN_SHORTCODE_CORE.FONTAWESOME_URL
+              help: PLUGIN_SHORTCODE_CORE.FONTAWESOME_URL_HELP
               size: large
 
             fontawesome.v5:
               type: toggle
-              label: Use Fontawesome Version 5
-              help: Allows usage of the 'fab', 'fas' and other new font families of Fontawesome 5.
+              label: PLUGIN_SHORTCODE_CORE.FONTAWESOME_V5
+              help: PLUGIN_SHORTCODE_CORE.FONTAWESOME_V5_HELP
               highlight: 0
               default: 0
               options:
-                1: Enabled
-                0: Disabled
+                1: PLUGIN_ADMIN.ENABLED
+                0: PLUGIN_ADMIN.DISABLED
               validate:
                 type: bool
 
         builder:
           type: tab
-          title: Shortcode Builder
+          title: PLUGIN_SHORTCODE_CORE.TAB_BUILDER
 
           fields:
             shortcodes_intro:
               type: spacer
-              title: Build your own shortcodes
+              title: PLUGIN_SHORTCODE_CORE.BUILDER_INTRO
 
             shortcodes:
               type: list
-              label: Shortcodes
-              help: 'Define your own shortcodes here — no plugin or PHP needed. Each one is backed by a Twig template or an inline output snippet, and receives the shortcode''s params, content and the raw shortcode object. Author-supplied parameters and content are auto-escaped on output. The two examples below show both styles.'
+              label: PLUGIN_SHORTCODE_CORE.BUILDER_SHORTCODES
+              help: PLUGIN_SHORTCODE_CORE.BUILDER_SHORTCODES_HELP
               style: vertical
               collapsed: true
-              btnLabel: Add Shortcode
+              btnLabel: PLUGIN_SHORTCODE_CORE.BUILDER_ADD_SHORTCODE
               fields:
                 .name:
                   type: text
-                  label: Tag
-                  help: 'The shortcode name — "callout" makes [callout]…[/callout] available.'
+                  label: PLUGIN_SHORTCODE_CORE.BUILDER_TAG
+                  help: PLUGIN_SHORTCODE_CORE.BUILDER_TAG_HELP
                   placeholder: callout
                 .template:
                   type: text
-                  label: Template
-                  help: 'A Twig template path, e.g. shortcodes/callout.html.twig. Receives params, content and shortcode. Takes precedence over Output when both are set.'
+                  label: PLUGIN_SHORTCODE_CORE.BUILDER_TEMPLATE
+                  help: PLUGIN_SHORTCODE_CORE.BUILDER_TEMPLATE_HELP
                   placeholder: 'shortcodes/callout.html.twig'
                 .output:
                   type: textarea
-                  label: Inline Output
-                  help: 'Inline Twig, used when no Template is set, e.g. <span class="badge">{{ content }}</span>'
+                  label: PLUGIN_SHORTCODE_CORE.BUILDER_OUTPUT
+                  help: PLUGIN_SHORTCODE_CORE.BUILDER_OUTPUT_HELP
                   rows: 3

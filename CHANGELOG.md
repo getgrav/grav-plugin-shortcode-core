@@ -1,3 +1,10 @@
+# v6.2.11
+## 12/07/2026
+
+1. [](#improved)
+    * The plugin settings and the shortcodes it adds to Editor Pro's shortcode dialogs now come from a language file (`PLUGIN_SHORTCODE_CORE.*`), so they can be translated. Translated shortcode dialogs need Editor Pro 2.0.27 or newer [#138](https://github.com/getgrav/grav-plugin-shortcode-core/issues/138)
+    * Removed the old Editor Pro JavaScript integration. It only ran when no shortcodes were registered, and then offered tags that wouldn't render
+
 # v6.2.10
 ## 11/22/2026
 
