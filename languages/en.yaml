@@ -1,0 +1,127 @@
+PLUGIN_SHORTCODE_CORE:
+  CENTER_TITLE: Center Align
+  CENTER_DESCRIPTION: Center align content
+  GROUP_CORE_SHORTCODES: Core Shortcodes
+  LEFT_TITLE: Left Align
+  LEFT_DESCRIPTION: Left align content
+  RIGHT_TITLE: Right Align
+  RIGHT_DESCRIPTION: Right align content
+  JUSTIFY_TITLE: Justify Align
+  JUSTIFY_DESCRIPTION: Justify align content
+  COLUMNS_TITLE: Columns Layout
+  COLUMNS_DESCRIPTION: Create multi-column layout with customizable spacing
+  COLUMNS_COUNT: Column Count
+  COLUMNS_WIDTH: Column Width
+  COLUMNS_WIDTH_PLACEHOLDER: e.g., 200px or auto
+  COLUMNS_GAP: Gap
+  COLUMNS_GAP_PLACEHOLDER: e.g., 30px or 1rem
+  COLUMNS_RULE: Column Rule
+  COLUMNS_RULE_PLACEHOLDER: "e.g., 1px solid #ccc"
+  DIV_TITLE: Div element
+  DIV_DESCRIPTION: Create a custom Div element
+  ATTR_ID: ID
+  ATTR_CLASS: Class
+  ATTR_CLASS_PLACEHOLDER: e.g., font-bold text-blue-500
+  ATTR_STYLE: Style
+  DIV_STYLE_PLACEHOLDER: "e.g., color: red; padding: 10px;"
+  SPAN_TITLE: Span element
+  SPAN_DESCRIPTION: Create a custom Span element
+  SPAN_STYLE_PLACEHOLDER: "e.g., color: red; font-weight: bold;"
+  SECTION_TITLE: Section Container
+  SECTION_DESCRIPTION: Semantic section with optional styling
+  SECTION_NAME: Section Name
+  SECTION_NAME_PLACEHOLDER: Optional section identifier
+  SECTION_PAGE: Page of Content
+  NOTICE_TITLE: Notice Box
+  NOTICE_DESCRIPTION: Create styled notice/alert boxes
+  NOTICE_TYPE: Notice Type
+  MARK_TITLE: Highlight Text
+  MARK_DESCRIPTION: Highlight text with background color
+  MARK_COLOR: Highlight Color
+  FA_TITLE: Font Awesome Icon
+  FA_DESCRIPTION: Insert Font Awesome icon
+  FA_ICON: Icon Name
+  FA_ICON_PLACEHOLDER: e.g., heart, star, user
+  FA_SIZE: Size
+  COLOR_TITLE: Text Color
+  COLOR_DESCRIPTION: Apply color to text
+  COLOR_COLOR: Text Color
+  SIZE_TITLE: Text Size
+  SIZE_DESCRIPTION: Change text size
+  SIZE_SIZE: Font Size
+  SIZE_SIZE_PLACEHOLDER: "e.g., 16px, 1.2em, 120%"
+  U_TITLE: Underline
+  U_DESCRIPTION: Underline text
+  FIGURE_TITLE: Figure
+  FIGURE_DESCRIPTION: Figure with optional caption
+  FIGURE_CLASS_PLACEHOLDER: e.g., full-width centered
+  FIGURE_CAPTION: Caption
+  FIGURE_CAPTION_PLACEHOLDER: Figure caption text
+  DETAILS_TITLE: Details/Summary
+  DETAILS_DESCRIPTION: Collapsible content section
+  DETAILS_SUMMARY: Summary Text
+  DETAILS_CLASS_PLACEHOLDER: e.g., accordion-item
+  H1_TITLE: Heading 1
+  H1_DESCRIPTION: Level 1 heading
+  H1_CLASS_PLACEHOLDER: e.g., section-title
+  H2_TITLE: Heading 2
+  H2_DESCRIPTION: Level 2 heading
+  H2_CLASS_PLACEHOLDER: e.g., subsection-title
+  H3_TITLE: Heading 3
+  H3_DESCRIPTION: Level 3 heading
+  HEADING_MINOR_CLASS_PLACEHOLDER: e.g., minor-heading
+  H4_TITLE: Heading 4
+  H4_DESCRIPTION: Level 4 heading
+  H5_TITLE: Heading 5
+  H5_DESCRIPTION: Level 5 heading
+  H6_TITLE: Heading 6
+  H6_DESCRIPTION: Level 6 heading
+  RAW_TITLE: Raw Content
+  RAW_DESCRIPTION: Prevent shortcode processing in content
+  LANG_TITLE: Language Filter
+  LANG_DESCRIPTION: Show content only for specific languages
+  LANG_LANG: Language Codes
+  LANG_LANG_PLACEHOLDER: e.g., en, fr, de (comma-separated)
+  LOREM_TITLE: Lorem Ipsum
+  LOREM_DESCRIPTION: Generate placeholder text
+  LOREM_P: Paragraphs
+  LOREM_S: Sentences
+  LOREM_W: Words
+  SAFE_EMAIL_TITLE: Safe Email
+  SAFE_EMAIL_DESCRIPTION: Obfuscated email address
+  SAFE_EMAIL_EMAIL: Email Address
+  SAFE_EMAIL_AUTOLINK: Auto Link
+  TAB_OPTIONS: Options
+  PLUGIN_ENABLED: Plugin Enabled
+  ACTIVE: Activated
+  ACTIVE_HELP: Site-Wide activation
+  ACTIVE_ADMIN: Activated in Admin
+  ADMIN_PAGES_ONLY: Admin Real-Pages Only
+  ADMIN_PAGES_ONLY_HELP: When activate, only process real-pages
+  PARSER: Processor
+  PARSER_HELP: Which built-in processor to use. Stack (fast and robust), Regular (robust reference), Regex (fast), WordPress (limited)
+  CUSTOM_SHORTCODES: Custom Shortcodes Path
+  CUSTOM_SHORTCODES_HELP: The path to a location where you store custom shortcode PHP classes.
+  EXCLUDE_DEFAULT_SHORTCODES: Excluded Default Shortcodes
+  EXCLUDE_DEFAULT_SHORTCODES_HELP: "Built-in tags to leave switched off, one per row, without brackets (for example `fa`). An excluded tag is no longer parsed, so it renders as literal text. Only applies while the default shortcodes are on."
+  CSS_NOTICE_ENABLED: Enable Notice Shortcode CSS
+  CSS_NOTICE_ENABLED_HELP: Enable the default notice CSS by default. Disable if you want to use your own custom CSS.
+  CSS_MARK_ENABLED: Enable Mark Color CSS
+  CSS_MARK_ENABLED_HELP: "Load the color classes used by `[mark class=blue]` (yellow, orange, red, pink, purple, blue, green and gray). Disable if you want to style the `mark-class-*` classes in your own CSS."
+  FONTAWESOME_LOAD: Load Fontawesome Library
+  FONTAWESOME_LOAD_HELP: "Used by the `safe-email` shortcode if your theme doesn't already load it"
+  FONTAWESOME_URL: Fontawesome URL
+  FONTAWESOME_URL_HELP: You can change the location of fontawesome by changing this URL
+  FONTAWESOME_V5: Use Fontawesome Version 5
+  FONTAWESOME_V5_HELP: Allows usage of the 'fab', 'fas' and other new font families of Fontawesome 5.
+  TAB_BUILDER: Shortcode Builder
+  BUILDER_INTRO: Build your own shortcodes
+  BUILDER_SHORTCODES: Shortcodes
+  BUILDER_SHORTCODES_HELP: "Define your own shortcodes here — no plugin or PHP needed. Each one is backed by a Twig template or an inline output snippet, and receives the shortcode's params, content and the raw shortcode object. Author-supplied parameters and content are auto-escaped on output. The two examples below show both styles."
+  BUILDER_ADD_SHORTCODE: Add Shortcode
+  BUILDER_TAG: Tag
+  BUILDER_TAG_HELP: "The shortcode name — \"callout\" makes [callout]…[/callout] available."
+  BUILDER_TEMPLATE: Template
+  BUILDER_TEMPLATE_HELP: A Twig template path, e.g. shortcodes/callout.html.twig. Receives params, content and shortcode. Takes precedence over Output when both are set.
+  BUILDER_OUTPUT: Inline Output
+  BUILDER_OUTPUT_HELP: "Inline Twig, used when no Template is set, e.g. <span class=\"badge\">{{ content }}</span>"
