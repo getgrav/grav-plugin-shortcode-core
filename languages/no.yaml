@@ -1,0 +1,127 @@
+PLUGIN_SHORTCODE_CORE:
+    ACTIVE: Aktivert
+    ACTIVE_ADMIN: 'Aktivert i Admin'
+    ACTIVE_HELP: 'Aktivering for hele nettstedet'
+    ADMIN_PAGES_ONLY: 'Kun ekte sider i Admin'
+    ADMIN_PAGES_ONLY_HELP: 'Når aktivert, prosesser kun ekte sider'
+    ATTR_CLASS: Klasse
+    ATTR_CLASS_PLACEHOLDER: 'f.eks. font-bold text-blue-500'
+    ATTR_ID: ID
+    ATTR_STYLE: Stil
+    BUILDER_ADD_SHORTCODE: 'Legg til kortkode'
+    BUILDER_INTRO: 'Bygg dine egne kortkoder'
+    BUILDER_OUTPUT: Inline-utdata
+    BUILDER_OUTPUT_HELP: 'Inline Twig, brukes når ingen mal er satt, f.eks. <span class="badge">{{ content }}</span>'
+    BUILDER_SHORTCODES: Kortkoder
+    BUILDER_SHORTCODES_HELP: 'Definer dine egne kortkoder her — ingen plugin eller PHP nødvendig. Hver av dem støttes av en Twig-mal eller et inline-utdatasnippet, og mottar kortkodens parametere, innhold og det rå kortkode-objektet. Forfatter-oppgitte parametere og innhold blir automatisk unnsluppet ved utdata. De to eksemplene nedenfor viser begge stiler.'
+    BUILDER_TAG: Tag
+    BUILDER_TAG_HELP: 'Kortkodenavnet — «callout» gjør [callout]…[/callout] tilgjengelig.'
+    BUILDER_TEMPLATE: Mal
+    BUILDER_TEMPLATE_HELP: 'En Twig-malbane, f.eks. shortcodes/callout.html.twig. Mottar params, content og shortcode. Har forrang over utdata når begge er satt.'
+    CENTER_DESCRIPTION: 'Senterjuster innhold'
+    CENTER_TITLE: Senterjuster
+    COLOR_COLOR: Tekstfarge
+    COLOR_DESCRIPTION: 'Bruk farge på tekst'
+    COLOR_TITLE: Tekstfarge
+    COLUMNS_COUNT: Kolonneantall
+    COLUMNS_DESCRIPTION: 'Lag flerspalters layout med tilpassbar avstand'
+    COLUMNS_GAP: Mellomrom
+    COLUMNS_GAP_PLACEHOLDER: 'f.eks. 30px eller 1rem'
+    COLUMNS_RULE: Spalteregel
+    COLUMNS_RULE_PLACEHOLDER: 'f.eks. 1px solid #ccc'
+    COLUMNS_TITLE: Spaltelayout
+    COLUMNS_WIDTH: Spaltebredde
+    COLUMNS_WIDTH_PLACEHOLDER: 'f.eks. 200px eller auto'
+    CSS_MARK_ENABLED: 'Aktiver markørfarge-CSS'
+    CSS_MARK_ENABLED_HELP: 'Last inn fargeklassene som brukes av `[mark class=blue]` (gul, oransje, rød, rosa, lilla, blå, grønn og grå). Deaktiver hvis du vil style `mark-class-*`-klassene i din egen CSS.'
+    CSS_NOTICE_ENABLED: 'Aktiver Notice Shortcode CSS'
+    CSS_NOTICE_ENABLED_HELP: 'Aktiver standard notice-CSS som standard. Deaktiver hvis du vil bruke din egen tilpassede CSS.'
+    CUSTOM_SHORTCODES: 'Sti for tilpassede shortcoder'
+    CUSTOM_SHORTCODES_HELP: 'Stien til en lokasjon hvor du lagrer tilpassede PHP-klasser for shortcoder.'
+    DETAILS_CLASS_PLACEHOLDER: 'f.eks. accordion-item'
+    DETAILS_DESCRIPTION: 'Sammenleggbar innholdsseksjon'
+    DETAILS_SUMMARY: Oppsummeringstekst
+    DETAILS_TITLE: Detaljer/Oppsummering
+    DIV_DESCRIPTION: 'Opprett et tilpasset Div-element'
+    DIV_STYLE_PLACEHOLDER: 'f.eks. color: red; padding: 10px;'
+    DIV_TITLE: Div-element
+    EXCLUDE_DEFAULT_SHORTCODES: 'Ekskluderte standard-shortcoder'
+    EXCLUDE_DEFAULT_SHORTCODES_HELP: 'Innebygde tagger som skal forbli avslått, én per linje, uten klammeparenteser (for eksempel `fa`). En ekskludert tagg blir ikke lenger analysert, så den gjengis som bokstavelig tekst. Gjelder kun mens standard-shortcoder er på.'
+    FA_DESCRIPTION: 'Sett inn Font Awesome-ikon'
+    FA_ICON: Ikonnavn
+    FA_ICON_PLACEHOLDER: 'f.eks. heart, star, user'
+    FA_SIZE: Størrelse
+    FA_TITLE: 'Font Awesome-ikon'
+    FIGURE_CAPTION: Bildetekst
+    FIGURE_CAPTION_PLACEHOLDER: 'Tekst til bildetekst'
+    FIGURE_CLASS_PLACEHOLDER: 'f.eks. full-width centered'
+    FIGURE_DESCRIPTION: 'Figur med valgfri bildetekst'
+    FIGURE_TITLE: Figur
+    FONTAWESOME_LOAD: 'Last inn Fontawesome-bibliotek'
+    FONTAWESOME_LOAD_HELP: 'Brukes av `safe-email`-shortcode hvis temaet ditt ikke allerede laster det inn'
+    FONTAWESOME_URL: Fontawesome-URL
+    FONTAWESOME_URL_HELP: 'Du kan endre plasseringen av fontawesome ved å endre denne URL-en'
+    FONTAWESOME_V5: 'Bruk Fontawesome versjon 5'
+    FONTAWESOME_V5_HELP: "Tillater bruk av 'fab', 'fas' og andre nye fontfamilier i Fontawesome 5."
+    GROUP_CORE_SHORTCODES: Kjerne-shortcodes
+    H1_CLASS_PLACEHOLDER: 'f.eks. section-title'
+    H1_DESCRIPTION: 'Overskrift nivå 1'
+    H1_TITLE: 'Overskrift 1'
+    H2_CLASS_PLACEHOLDER: 'f.eks. subsection-title'
+    H2_DESCRIPTION: 'Overskrift nivå 2'
+    H2_TITLE: 'Overskrift 2'
+    H3_DESCRIPTION: 'Overskrift nivå 3'
+    H3_TITLE: 'Overskrift 3'
+    H4_DESCRIPTION: 'Overskrift nivå 4'
+    H4_TITLE: 'Overskrift 4'
+    H5_DESCRIPTION: 'Overskrift nivå 5'
+    H5_TITLE: 'Overskrift 5'
+    H6_DESCRIPTION: 'Overskrift nivå 6'
+    H6_TITLE: 'Overskrift 6'
+    HEADING_MINOR_CLASS_PLACEHOLDER: 'f.eks. minor-heading'
+    JUSTIFY_DESCRIPTION: 'Juster innholdet blokk'
+    JUSTIFY_TITLE: Blokkjuster
+    LANG_DESCRIPTION: 'Vis innhold kun for spesifikke språk'
+    LANG_LANG: Språkkoder
+    LANG_LANG_PLACEHOLDER: 'f.eks. en, fr, de (kommadelt)'
+    LANG_TITLE: Språkfilter
+    LEFT_DESCRIPTION: 'Venstrejuster innholdet'
+    LEFT_TITLE: Venstrejuster
+    LOREM_DESCRIPTION: 'Generer plassholdertekst'
+    LOREM_P: Avsnitt
+    LOREM_S: Setninger
+    LOREM_TITLE: 'Lorem Ipsum'
+    LOREM_W: Ord
+    MARK_COLOR: Uthevingsfarge
+    MARK_DESCRIPTION: 'Uthev tekst med bakgrunnsfarge'
+    MARK_TITLE: 'Uthev tekst'
+    NOTICE_DESCRIPTION: 'Opprett stiliserte varslingsbokser'
+    NOTICE_TITLE: Varslingsboks
+    NOTICE_TYPE: Varslingstype
+    PARSER: Prosessor
+    PARSER_HELP: 'Hvilken innebygd prosessor som skal brukes. Stack (rask og robust), Regular (robust referanse), Regex (rask), WordPress (begrenset)'
+    PLUGIN_ENABLED: 'Programtillegg aktivert'
+    RAW_DESCRIPTION: 'Forhindre kortkodebehandling i innhold'
+    RAW_TITLE: 'Rått innhold'
+    RIGHT_DESCRIPTION: 'Høyrejuster innhold'
+    RIGHT_TITLE: Høyrejuster
+    SAFE_EMAIL_AUTOLINK: Auto-lenke
+    SAFE_EMAIL_DESCRIPTION: 'Obfuskert e-postadresse'
+    SAFE_EMAIL_EMAIL: E-postadresse
+    SAFE_EMAIL_TITLE: 'Trygg e-post'
+    SECTION_DESCRIPTION: 'Semantisk seksjon med valgfri formatering'
+    SECTION_NAME: Seksjonsnavn
+    SECTION_NAME_PLACEHOLDER: 'Valgfri seksjonsidentifikator'
+    SECTION_PAGE: 'Side med innhold'
+    SECTION_TITLE: Seksjonsbeholder
+    SIZE_DESCRIPTION: 'Endre tekststørrelse'
+    SIZE_SIZE: Skriftstørrelse
+    SIZE_SIZE_PLACEHOLDER: 'f.eks. 16px, 1.2em, 120%'
+    SIZE_TITLE: Tekststørrelse
+    SPAN_DESCRIPTION: 'Opprett et tilpasset Span-element'
+    SPAN_STYLE_PLACEHOLDER: 'f.eks. color: red; font-weight: bold;'
+    SPAN_TITLE: Span-element
+    TAB_BUILDER: Kortkodebygger
+    TAB_OPTIONS: Alternativer
+    U_DESCRIPTION: 'Understreket tekst'
+    U_TITLE: Understreking

@@ -1,0 +1,127 @@
+PLUGIN_SHORTCODE_CORE:
+    ACTIVE: Aktiválva
+    ACTIVE_ADMIN: 'Aktiválva az Adminisztrációban'
+    ACTIVE_HELP: 'Aktiválás az egész webhelyen'
+    ADMIN_PAGES_ONLY: 'Csak valós oldalak az Adminisztrációban'
+    ADMIN_PAGES_ONLY_HELP: 'Ha aktiválva van, csak a valós oldalakat dolgozza fel'
+    ATTR_CLASS: Osztály
+    ATTR_CLASS_PLACEHOLDER: 'pl. font-bold text-blue-500'
+    ATTR_ID: Azonosító
+    ATTR_STYLE: Stílus
+    BUILDER_ADD_SHORTCODE: 'Shortcode hozzáadása'
+    BUILDER_INTRO: 'Saját shortcode-ok létrehozása'
+    BUILDER_OUTPUT: 'Beágyazott kimenet'
+    BUILDER_OUTPUT_HELP: 'Beágyazott Twig, akkor használatos, ha nincs sablon beállítva, pl. <span class="badge">{{ content }}</span>'
+    BUILDER_SHORTCODES: Shortcode-ok
+    BUILDER_SHORTCODES_HELP: 'Itt definiálhatja saját shortcode-jait – nincs szükség külön bővítményre vagy PHP kódra. Mindegyik egy Twig sablonnal vagy egy beágyazott kimeneti kódrészlettel működik, és megkapja a shortcode paramétereit, tartalmát, valamint a nyers shortcode objektumot. A szerző által megadott paraméterek és tartalom kimenetkor automatikusan védve (escaped) lesznek. Az alábbi két példa mindkét stílust bemutatja.'
+    BUILDER_TAG: Címke
+    BUILDER_TAG_HELP: 'A shortcode neve – a „callout” elérhetővé teszi a [callout]…[/callout] formátumot.'
+    BUILDER_TEMPLATE: Sablon
+    BUILDER_TEMPLATE_HELP: 'Egy Twig sablon útvonala, pl. shortcodes/callout.html.twig. Megkapja a paramétereket, a tartalmat és a shortcode objektumot. Elsőbbséget élvez a kimenettel szemben, ha mindkettő meg van adva.'
+    CENTER_DESCRIPTION: 'Tartalom középre igazítása'
+    CENTER_TITLE: 'Középre igazítás'
+    COLOR_COLOR: 'Szöveg színe'
+    COLOR_DESCRIPTION: 'Szín alkalmazása a szövegre'
+    COLOR_TITLE: 'Szöveg színe'
+    COLUMNS_COUNT: 'Oszlopok száma'
+    COLUMNS_DESCRIPTION: 'Többoszlopos elrendezés létrehozása testreszabható térközzel'
+    COLUMNS_GAP: Hézag
+    COLUMNS_GAP_PLACEHOLDER: 'pl. 30px vagy 1rem'
+    COLUMNS_RULE: Oszlopvonal
+    COLUMNS_RULE_PLACEHOLDER: 'pl. 1px solid #ccc'
+    COLUMNS_TITLE: Oszlopelrendezés
+    COLUMNS_WIDTH: Oszlopszélesség
+    COLUMNS_WIDTH_PLACEHOLDER: 'pl. 200px vagy auto'
+    CSS_MARK_ENABLED: 'Mark Color CSS engedélyezése'
+    CSS_MARK_ENABLED_HELP: 'A `[mark class=blue]` által használt színosztályok (sárga, narancssárga, piros, rózsaszín, lila, kék, zöld és szürke) betöltése. Kapcsolja ki, ha saját CSS-ben szeretné formázni a `mark-class-*` osztályokat.'
+    CSS_NOTICE_ENABLED: 'Notice Shortcode CSS engedélyezése'
+    CSS_NOTICE_ENABLED_HELP: 'Az alapértelmezett notice CSS engedélyezése. Kapcsolja ki, ha saját egyedi CSS-t szeretne használni.'
+    CUSTOM_SHORTCODES: 'Egyedi Shortcode-ok elérési útja'
+    CUSTOM_SHORTCODES_HELP: 'Az az útvonal, ahol az egyedi shortcode PHP osztályokat tárolja.'
+    DETAILS_CLASS_PLACEHOLDER: 'pl. accordion-item'
+    DETAILS_DESCRIPTION: 'Összecsukható tartalomrész'
+    DETAILS_SUMMARY: 'Összegző szöveg'
+    DETAILS_TITLE: Részletek/Összegzés
+    DIV_DESCRIPTION: 'Egyedi Div elem létrehozása'
+    DIV_STYLE_PLACEHOLDER: 'pl. color: red; padding: 10px;'
+    DIV_TITLE: 'Div elem'
+    EXCLUDE_DEFAULT_SHORTCODES: 'Kizárt alapértelmezett Shortcode-ok'
+    EXCLUDE_DEFAULT_SHORTCODES_HELP: 'Beépített tagek, amelyeket ki szeretne kapcsolni, soronként egyet, zárójelek nélkül (például `fa`). A kizárt tag nem lesz értelmezve, így szó szerinti szövegként jelenik meg. Csak akkor érvényes, ha az alapértelmezett shortcode-ok be vannak kapcsolva.'
+    FA_DESCRIPTION: 'Font Awesome ikon beszúrása'
+    FA_ICON: 'Ikon neve'
+    FA_ICON_PLACEHOLDER: 'pl. szív, csillag, felhasználó'
+    FA_SIZE: Méret
+    FA_TITLE: 'Font Awesome ikon'
+    FIGURE_CAPTION: Felirat
+    FIGURE_CAPTION_PLACEHOLDER: 'Az ábra feliratszövege'
+    FIGURE_CLASS_PLACEHOLDER: 'pl. teljes szélességű középre igazított'
+    FIGURE_DESCRIPTION: 'Ábra opcionális felirattal'
+    FIGURE_TITLE: Ábra
+    FONTAWESOME_LOAD: 'Fontawesome könyvtár betöltése'
+    FONTAWESOME_LOAD_HELP: 'A `safe-email` shortcode használja, ha a sablonod még nem tölti be'
+    FONTAWESOME_URL: 'Fontawesome URL'
+    FONTAWESOME_URL_HELP: 'Módosíthatod a Fontawesome helyét ennek az URL-nek a megváltoztatásával'
+    FONTAWESOME_V5: 'Fontawesome 5-ös verzió használata'
+    FONTAWESOME_V5_HELP: "Lehetővé teszi a 'fab', 'fas' és más új Fontawesome 5 betűcsaládok használatát."
+    GROUP_CORE_SHORTCODES: 'Alapvető shortcode-ok'
+    H1_CLASS_PLACEHOLDER: 'pl. szakasz-cím'
+    H1_DESCRIPTION: '1. szintű címsor'
+    H1_TITLE: '1. címsor'
+    H2_CLASS_PLACEHOLDER: 'pl. alszakasz-cím'
+    H2_DESCRIPTION: '2. szintű címsor'
+    H2_TITLE: '2. címsor'
+    H3_DESCRIPTION: '3. szintű címsor'
+    H3_TITLE: '3. címsor'
+    H4_DESCRIPTION: '4. szintű címsor'
+    H4_TITLE: '4. címsor'
+    H5_DESCRIPTION: '5. szintű címsor'
+    H5_TITLE: '5. címsor'
+    H6_DESCRIPTION: '6. szintű címsor'
+    H6_TITLE: '6. címsor'
+    HEADING_MINOR_CLASS_PLACEHOLDER: 'pl. minor-heading'
+    JUSTIFY_DESCRIPTION: 'Tartalom sorkizárt igazítása'
+    JUSTIFY_TITLE: 'Sorkizárt igazítás'
+    LANG_DESCRIPTION: 'Tartalom megjelenítése csak meghatározott nyelveken'
+    LANG_LANG: 'Nyelvi kódok'
+    LANG_LANG_PLACEHOLDER: 'pl. en, fr, de (vesszővel elválasztva)'
+    LANG_TITLE: 'Nyelvi szűrő'
+    LEFT_DESCRIPTION: 'Tartalom balra igazítása'
+    LEFT_TITLE: 'Balra igazítás'
+    LOREM_DESCRIPTION: 'Helyőrző szöveg generálása'
+    LOREM_P: Bekezdések
+    LOREM_S: Mondatok
+    LOREM_TITLE: 'Lorem Ipsum'
+    LOREM_W: Szavak
+    MARK_COLOR: 'Kiemelés színe'
+    MARK_DESCRIPTION: 'Szöveg kiemelése háttérszínnel'
+    MARK_TITLE: 'Szöveg kiemelése'
+    NOTICE_DESCRIPTION: 'Stílusos értesítési/figyelmeztető dobozok létrehozása'
+    NOTICE_TITLE: 'Értesítési doboz'
+    NOTICE_TYPE: 'Értesítés típusa'
+    PARSER: Feldolgozó
+    PARSER_HELP: 'Melyik beépített processzor használandó. Stack (gyors és robusztus), Regular (robusztus referencia), Regex (gyors), WordPress (korlátozott)'
+    PLUGIN_ENABLED: 'Bővítmény engedélyezve'
+    RAW_DESCRIPTION: 'Shortcode-feldolgozás megakadályozása a tartalomban'
+    RAW_TITLE: 'Nyers tartalom'
+    RIGHT_DESCRIPTION: 'Tartalom jobbra igazítása'
+    RIGHT_TITLE: 'Jobbra igazítás'
+    SAFE_EMAIL_AUTOLINK: 'Automatikus link'
+    SAFE_EMAIL_DESCRIPTION: 'Obfuszkált e-mail cím'
+    SAFE_EMAIL_EMAIL: 'E-mail cím'
+    SAFE_EMAIL_TITLE: 'Biztonságos e-mail'
+    SECTION_DESCRIPTION: 'Szemantikus szakasz opcionális stílussal'
+    SECTION_NAME: 'Szakasz neve'
+    SECTION_NAME_PLACEHOLDER: 'Opcionális szakaszazonosító'
+    SECTION_PAGE: 'Tartalmi oldal'
+    SECTION_TITLE: Szakasztároló
+    SIZE_DESCRIPTION: 'Szövegméret módosítása'
+    SIZE_SIZE: Betűméret
+    SIZE_SIZE_PLACEHOLDER: 'pl.: 16px, 1.2em, 120%'
+    SIZE_TITLE: Szövegméret
+    SPAN_DESCRIPTION: 'Egyéni Span elem létrehozása'
+    SPAN_STYLE_PLACEHOLDER: 'pl.: color: red; font-weight: bold;'
+    SPAN_TITLE: 'Span elem'
+    TAB_BUILDER: Shortcode-készítő
+    TAB_OPTIONS: Beállítások
+    U_DESCRIPTION: 'Szöveg aláhúzása'
+    U_TITLE: Aláhúzás

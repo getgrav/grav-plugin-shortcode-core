@@ -1,0 +1,127 @@
+PLUGIN_SHORTCODE_CORE:
+    ACTIVE: Aktiviert
+    ACTIVE_ADMIN: 'Im Admin-Bereich aktiviert'
+    ACTIVE_HELP: 'Website-weite Aktivierung'
+    ADMIN_PAGES_ONLY: 'Nur für echte Admin-Seiten'
+    ADMIN_PAGES_ONLY_HELP: 'Wenn aktiviert, werden nur echte Seiten verarbeitet'
+    ATTR_CLASS: Klasse
+    ATTR_CLASS_PLACEHOLDER: 'z. B. font-bold text-blue-500'
+    ATTR_ID: ID
+    ATTR_STYLE: Stil
+    BUILDER_ADD_SHORTCODE: 'Shortcode hinzufügen'
+    BUILDER_INTRO: 'Eigene Shortcodes erstellen'
+    BUILDER_OUTPUT: Inline-Ausgabe
+    BUILDER_OUTPUT_HELP: 'Inline-Twig, verwendet, wenn kein Template festgelegt ist, z. B. <span class="badge">{{ content }}</span>'
+    BUILDER_SHORTCODES: Shortcodes
+    BUILDER_SHORTCODES_HELP: 'Definieren Sie hier Ihre eigenen Shortcodes – ganz ohne Plugin oder PHP. Jeder wird durch ein Twig-Template oder ein Inline-Ausgabe-Snippet unterstützt und empfängt die Parameter, den Inhalt und das rohe Shortcode-Objekt des Shortcodes. Vom Autor bereitgestellte Parameter und Inhalte werden bei der Ausgabe automatisch escaped. Die beiden folgenden Beispiele zeigen beide Stile.'
+    BUILDER_TAG: Tag
+    BUILDER_TAG_HELP: 'Der Shortcode-Name – „callout“ macht [callout]…[/callout] verfügbar.'
+    BUILDER_TEMPLATE: Template
+    BUILDER_TEMPLATE_HELP: 'Ein Twig-Template-Pfad, z. B. shortcodes/callout.html.twig. Empfängt Parameter, Inhalt und Shortcode. Hat Vorrang vor der Ausgabe, wenn beide festgelegt sind.'
+    CENTER_DESCRIPTION: 'Inhalt zentriert ausrichten'
+    CENTER_TITLE: 'Zentrierte Ausrichtung'
+    COLOR_COLOR: Textfarbe
+    COLOR_DESCRIPTION: 'Farbe auf Text anwenden'
+    COLOR_TITLE: Textfarbe
+    COLUMNS_COUNT: Spaltenanzahl
+    COLUMNS_DESCRIPTION: 'Erstellt ein mehrspaltiges Layout mit anpassbaren Abständen'
+    COLUMNS_GAP: Abstand
+    COLUMNS_GAP_PLACEHOLDER: 'z. B. 30px oder 1rem'
+    COLUMNS_RULE: Spaltenlinie
+    COLUMNS_RULE_PLACEHOLDER: 'z. B. 1px solid #ccc'
+    COLUMNS_TITLE: Spalten-Layout
+    COLUMNS_WIDTH: Spaltenbreite
+    COLUMNS_WIDTH_PLACEHOLDER: 'z. B. 200px oder auto'
+    CSS_MARK_ENABLED: 'Mark-Color-CSS aktivieren'
+    CSS_MARK_ENABLED_HELP: 'Lädt die von `[mark class=blue]` verwendeten Farbklassen (yellow, orange, red, pink, purple, blue, green und gray). Deaktivieren Sie dies, wenn Sie die `mark-class-*`-Klassen in Ihrem eigenen CSS gestalten möchten.'
+    CSS_NOTICE_ENABLED: 'Notice-Shortcode-CSS aktivieren'
+    CSS_NOTICE_ENABLED_HELP: 'Aktiviert standardmäßig das Notice-CSS. Deaktivieren Sie dies, wenn Sie Ihr eigenes benutzerdefiniertes CSS verwenden möchten.'
+    CUSTOM_SHORTCODES: 'Pfad für benutzerdefinierte Shortcodes'
+    CUSTOM_SHORTCODES_HELP: 'Der Pfad zu einem Speicherort für Ihre benutzerdefinierten Shortcode-PHP-Klassen.'
+    DETAILS_CLASS_PLACEHOLDER: 'z. B. accordion-item'
+    DETAILS_DESCRIPTION: 'Einklappbarer Inhaltsbereich'
+    DETAILS_SUMMARY: Zusammenfassungstext
+    DETAILS_TITLE: Details/Zusammenfassung
+    DIV_DESCRIPTION: 'Erstellt ein benutzerdefiniertes Div-Element'
+    DIV_STYLE_PLACEHOLDER: 'z. B. color: red; padding: 10px;'
+    DIV_TITLE: Div-Element
+    EXCLUDE_DEFAULT_SHORTCODES: 'Ausgeschlossene Standard-Shortcodes'
+    EXCLUDE_DEFAULT_SHORTCODES_HELP: 'Eingebaute Tags, die deaktiviert bleiben sollen, eines pro Zeile, ohne Klammern (zum Beispiel `fa`). Ein ausgeschlossener Tag wird nicht mehr geparst und daher als normaler Text ausgegeben. Gilt nur, wenn die Standard-Shortcodes aktiviert sind.'
+    FA_DESCRIPTION: 'Font-Awesome-Icon einfügen'
+    FA_ICON: Icon-Name
+    FA_ICON_PLACEHOLDER: 'z. B. heart, star, user'
+    FA_SIZE: Größe
+    FA_TITLE: 'Font Awesome Icon'
+    FIGURE_CAPTION: Bildunterschrift
+    FIGURE_CAPTION_PLACEHOLDER: 'Text für die Bildunterschrift'
+    FIGURE_CLASS_PLACEHOLDER: 'z. B. full-width centered'
+    FIGURE_DESCRIPTION: 'Bild mit optionaler Bildunterschrift'
+    FIGURE_TITLE: Abbildung
+    FONTAWESOME_LOAD: 'Fontawesome-Bibliothek laden'
+    FONTAWESOME_LOAD_HELP: 'Wird vom `safe-email`-Shortcode verwendet, falls Ihr Theme diese nicht bereits lädt'
+    FONTAWESOME_URL: Fontawesome-URL
+    FONTAWESOME_URL_HELP: 'Sie können den Speicherort von Fontawesome ändern, indem Sie diese URL anpassen'
+    FONTAWESOME_V5: 'Fontawesome Version 5 verwenden'
+    FONTAWESOME_V5_HELP: "Ermöglicht die Nutzung von 'fab', 'fas' und anderen neuen Schriftfamilien von Fontawesome 5."
+    GROUP_CORE_SHORTCODES: Kern-Shortcodes
+    H1_CLASS_PLACEHOLDER: 'z. B. section-title'
+    H1_DESCRIPTION: 'Überschrift der Ebene 1'
+    H1_TITLE: 'Überschrift 1'
+    H2_CLASS_PLACEHOLDER: 'z. B. subsection-title'
+    H2_DESCRIPTION: 'Überschrift der Ebene 2'
+    H2_TITLE: 'Überschrift 2'
+    H3_DESCRIPTION: 'Überschrift der Ebene 3'
+    H3_TITLE: 'Überschrift 3'
+    H4_DESCRIPTION: 'Überschrift der Ebene 4'
+    H4_TITLE: 'Überschrift 4'
+    H5_DESCRIPTION: 'Überschrift Ebene 5'
+    H5_TITLE: 'Überschrift 5'
+    H6_DESCRIPTION: 'Überschrift Ebene 6'
+    H6_TITLE: 'Überschrift 6'
+    HEADING_MINOR_CLASS_PLACEHOLDER: 'z. B. minor-heading'
+    JUSTIFY_DESCRIPTION: 'Inhalt im Blocksatz ausrichten'
+    JUSTIFY_TITLE: Blocksatz
+    LANG_DESCRIPTION: 'Inhalt nur für bestimmte Sprachen anzeigen'
+    LANG_LANG: Sprachcodes
+    LANG_LANG_PLACEHOLDER: 'z. B. en, fr, de (durch Kommas getrennt)'
+    LANG_TITLE: Sprachfilter
+    LEFT_DESCRIPTION: 'Inhalt linksbündig ausrichten'
+    LEFT_TITLE: Linksbündig
+    LOREM_DESCRIPTION: 'Platzhaltertext generieren'
+    LOREM_P: Absätze
+    LOREM_S: Sätze
+    LOREM_TITLE: 'Lorem Ipsum'
+    LOREM_W: Wörter
+    MARK_COLOR: Hervorhebungsfarbe
+    MARK_DESCRIPTION: 'Text mit Hintergrundfarbe hervorheben'
+    MARK_TITLE: 'Text hervorheben'
+    NOTICE_DESCRIPTION: 'Stilisierte Hinweis-/Warnboxen erstellen'
+    NOTICE_TITLE: Hinweisbox
+    NOTICE_TYPE: Hinweistyp
+    PARSER: Prozessor
+    PARSER_HELP: 'Welcher integrierte Prozessor verwendet werden soll. Stack (schnell und robust), Regular (robuste Referenz), Regex (schnell), WordPress (eingeschränkt)'
+    PLUGIN_ENABLED: 'Plugin aktiviert'
+    RAW_DESCRIPTION: 'Shortcode-Verarbeitung im Inhalt verhindern'
+    RAW_TITLE: 'Unverarbeiteter Inhalt'
+    RIGHT_DESCRIPTION: 'Inhalt rechts ausrichten'
+    RIGHT_TITLE: Rechtsbündig
+    SAFE_EMAIL_AUTOLINK: 'Automatische Verlinkung'
+    SAFE_EMAIL_DESCRIPTION: 'Verschleierte E-Mail-Adresse'
+    SAFE_EMAIL_EMAIL: E-Mail-Adresse
+    SAFE_EMAIL_TITLE: 'Sichere E-Mail'
+    SECTION_DESCRIPTION: 'Semantischer Abschnitt mit optionalem Styling'
+    SECTION_NAME: Abschnittsname
+    SECTION_NAME_PLACEHOLDER: 'Optionaler Abschnittsbezeichner'
+    SECTION_PAGE: Inhaltsseite
+    SECTION_TITLE: Abschnitts-Container
+    SIZE_DESCRIPTION: 'Textgröße ändern'
+    SIZE_SIZE: Schriftgröße
+    SIZE_SIZE_PLACEHOLDER: 'z. B. 16px, 1.2em, 120%'
+    SIZE_TITLE: Textgröße
+    SPAN_DESCRIPTION: 'Ein benutzerdefiniertes Span-Element erstellen'
+    SPAN_STYLE_PLACEHOLDER: 'z. B. color: red; font-weight: bold;'
+    SPAN_TITLE: Span-Element
+    TAB_BUILDER: Shortcode-Builder
+    TAB_OPTIONS: Optionen
+    U_DESCRIPTION: 'Text unterstreichen'
+    U_TITLE: Unterstrichen

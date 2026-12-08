@@ -1,0 +1,127 @@
+PLUGIN_SHORTCODE_CORE:
+    ACTIVE: 已激活
+    ACTIVE_ADMIN: 在后台中激活
+    ACTIVE_HELP: 全站激活
+    ADMIN_PAGES_ONLY: 仅后台真实页面
+    ADMIN_PAGES_ONLY_HELP: 激活后，仅处理真实页面
+    ATTR_CLASS: 类名
+    ATTR_CLASS_PLACEHOLDER: '例如：font-bold text-blue-500'
+    ATTR_ID: ID
+    ATTR_STYLE: 样式
+    BUILDER_ADD_SHORTCODE: 添加简码
+    BUILDER_INTRO: 构建您自己的简码
+    BUILDER_OUTPUT: 行内输出
+    BUILDER_OUTPUT_HELP: '行内 Twig，在未设置模板时使用，例如 <span class="badge">{{ content }}</span>'
+    BUILDER_SHORTCODES: 简码
+    BUILDER_SHORTCODES_HELP: '在此处定义您自己的简码 —— 无需插件或 PHP。每一个简码都由 Twig 模板或行内输出片段支持，并接收简码的参数、内容和原始简码对象。作者提供的参数和内容在输出时会自动转义。下方的两个示例展示了这两种样式。'
+    BUILDER_TAG: 标签
+    BUILDER_TAG_HELP: '简码名称 —— 「callout」即可使用 [callout]…[/callout]。'
+    BUILDER_TEMPLATE: 模板
+    BUILDER_TEMPLATE_HELP: 'Twig 模板路径，例如 shortcodes/callout.html.twig。接收参数、内容和简码对象。当同时设置时，优先级高于「输出」。'
+    CENTER_DESCRIPTION: 居中对齐内容
+    CENTER_TITLE: 居中对齐
+    COLOR_COLOR: 文本颜色
+    COLOR_DESCRIPTION: 应用颜色到文本
+    COLOR_TITLE: 文本颜色
+    COLUMNS_COUNT: 列数
+    COLUMNS_DESCRIPTION: 创建具有可自定义间距的多列布局
+    COLUMNS_GAP: 间距
+    COLUMNS_GAP_PLACEHOLDER: '例如：30px 或 1rem'
+    COLUMNS_RULE: 列规则
+    COLUMNS_RULE_PLACEHOLDER: '例如：1px solid #ccc'
+    COLUMNS_TITLE: 列布局
+    COLUMNS_WIDTH: 列宽
+    COLUMNS_WIDTH_PLACEHOLDER: '例如：200px 或 auto'
+    CSS_MARK_ENABLED: '启用 Mark Color CSS'
+    CSS_MARK_ENABLED_HELP: '加载 `[mark class=blue]` 使用的颜色类（黄色、橙色、红色、粉色、紫色、蓝色、绿色和灰色）。如果您想在自己的 CSS 中设置 `mark-class-*` 类的样式，请禁用此项。'
+    CSS_NOTICE_ENABLED: '启用 Notice Shortcode CSS'
+    CSS_NOTICE_ENABLED_HELP: '默认启用内置的 notice CSS。如果您想使用自己的自定义 CSS，请禁用此项。'
+    CUSTOM_SHORTCODES: 自定义短代码路径
+    CUSTOM_SHORTCODES_HELP: '存储自定义短代码 PHP 类所在位置的路径。'
+    DETAILS_CLASS_PLACEHOLDER: 例如：accordion-item
+    DETAILS_DESCRIPTION: 可折叠内容部分
+    DETAILS_SUMMARY: 摘要文本
+    DETAILS_TITLE: 详细信息/摘要
+    DIV_DESCRIPTION: '创建一个自定义 Div 元素'
+    DIV_STYLE_PLACEHOLDER: '例如：color: red; padding: 10px;'
+    DIV_TITLE: 'Div 元素'
+    EXCLUDE_DEFAULT_SHORTCODES: 排除的默认短代码
+    EXCLUDE_DEFAULT_SHORTCODES_HELP: '保持关闭状态的内置标签，每行一个，无需括号（例如 `fa`）。被排除的标签将不再被解析，因此会按原样显示为纯文本。仅在开启默认短代码时有效。'
+    FA_DESCRIPTION: '插入 Font Awesome 图标'
+    FA_ICON: 图标名称
+    FA_ICON_PLACEHOLDER: '例如：heart, star, user'
+    FA_SIZE: 尺寸
+    FA_TITLE: 'Font Awesome 图标'
+    FIGURE_CAPTION: 说明文字
+    FIGURE_CAPTION_PLACEHOLDER: 图片说明文字
+    FIGURE_CLASS_PLACEHOLDER: '例如：full-width centered'
+    FIGURE_DESCRIPTION: 带有可选说明文字的图片
+    FIGURE_TITLE: 图片
+    FONTAWESOME_LOAD: '加载 Fontawesome 库'
+    FONTAWESOME_LOAD_HELP: '如果您的主题尚未加载，则由 `safe-email` 短代码使用'
+    FONTAWESOME_URL: 'Fontawesome URL'
+    FONTAWESOME_URL_HELP: '您可以通过更改此 URL 来更改 fontawesome 的位置'
+    FONTAWESOME_V5: '使用 Fontawesome 版本 5'
+    FONTAWESOME_V5_HELP: "允许使用 Fontawesome 5 的 'fab'、'fas' 及其他新字体系列。"
+    GROUP_CORE_SHORTCODES: 核心短代码
+    H1_CLASS_PLACEHOLDER: 例如：section-title
+    H1_DESCRIPTION: 一级标题
+    H1_TITLE: '标题 1'
+    H2_CLASS_PLACEHOLDER: 例如：subsection-title
+    H2_DESCRIPTION: 二级标题
+    H2_TITLE: '标题 2'
+    H3_DESCRIPTION: 三级标题
+    H3_TITLE: '标题 3'
+    H4_DESCRIPTION: 四级标题
+    H4_TITLE: '标题 4'
+    H5_DESCRIPTION: 5级标题
+    H5_TITLE: '标题 5'
+    H6_DESCRIPTION: 6级标题
+    H6_TITLE: '标题 6'
+    HEADING_MINOR_CLASS_PLACEHOLDER: 例如：minor-heading
+    JUSTIFY_DESCRIPTION: 两端对齐内容
+    JUSTIFY_TITLE: 两端对齐
+    LANG_DESCRIPTION: 仅为特定语言显示内容
+    LANG_LANG: 语言代码
+    LANG_LANG_PLACEHOLDER: '例如：en, fr, de（逗号分隔）'
+    LANG_TITLE: 语言过滤器
+    LEFT_DESCRIPTION: 左对齐内容
+    LEFT_TITLE: 左对齐
+    LOREM_DESCRIPTION: 生成占位文本
+    LOREM_P: 段落
+    LOREM_S: 句子
+    LOREM_TITLE: 'Lorem Ipsum'
+    LOREM_W: 单词
+    MARK_COLOR: 高亮颜色
+    MARK_DESCRIPTION: 用背景色高亮文本
+    MARK_TITLE: 高亮文本
+    NOTICE_DESCRIPTION: 创建样式化的通知/警告框
+    NOTICE_TITLE: 通知框
+    NOTICE_TYPE: 通知类型
+    PARSER: 处理器
+    PARSER_HELP: 使用哪种内置处理器。Stack（快速且稳健），Regular（稳健参考），Regex（快速），WordPress（受限）
+    PLUGIN_ENABLED: 插件已启用
+    RAW_DESCRIPTION: 防止在内容中处理简码（Shortcode）
+    RAW_TITLE: 原始内容
+    RIGHT_DESCRIPTION: 右对齐内容
+    RIGHT_TITLE: 右对齐
+    SAFE_EMAIL_AUTOLINK: 自动链接
+    SAFE_EMAIL_DESCRIPTION: 混淆处理后的电子邮件地址
+    SAFE_EMAIL_EMAIL: 电子邮件地址
+    SAFE_EMAIL_TITLE: 安全电子邮件
+    SECTION_DESCRIPTION: 带有可选样式的语义部分
+    SECTION_NAME: 部分名称
+    SECTION_NAME_PLACEHOLDER: 可选的部分标识符
+    SECTION_PAGE: 内容页面
+    SECTION_TITLE: 部分容器
+    SIZE_DESCRIPTION: 更改文本大小
+    SIZE_SIZE: 字体大小
+    SIZE_SIZE_PLACEHOLDER: '例如：16px, 1.2em, 120%'
+    SIZE_TITLE: 文本大小
+    SPAN_DESCRIPTION: '创建一个自定义 Span 元素'
+    SPAN_STYLE_PLACEHOLDER: '例如：color: red; font-weight: bold;'
+    SPAN_TITLE: 'Span 元素'
+    TAB_BUILDER: 简码生成器
+    TAB_OPTIONS: 选项
+    U_DESCRIPTION: 下划线文本
+    U_TITLE: 下划线
