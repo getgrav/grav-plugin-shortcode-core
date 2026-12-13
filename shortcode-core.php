@@ -332,7 +332,7 @@ class ShortcodeCorePlugin extends Plugin
      */
     public function onTwigInitialized()
     {
-        $this->grav['twig']->twig()->addFilter(new TwigFilter('shortcodes', [$this->shortcodes, 'processShortcodes']));
+        $this->grav['twig']->twig()->addFilter(new TwigFilter('shortcodes', [$this->shortcodes, 'processShortcodes'], ['preserves_safety' => ['html']]));
         $this->grav['twig']->twig_vars['shortcode'] = new ShortcodeTwigVar();
     }
 

@@ -1,3 +1,9 @@
+# v6.2.12
+## 12/13/2026
+
+1. [](#improved)
+    * The `|shortcodes` Twig filter keeps the safety of its input, so a string literal or `|markdown` output renders without `|raw`; the README explains when `|raw` is still needed [#123](https://github.com/getgrav/grav-plugin-shortcode-core/issues/123)
+
 # v6.2.11
 ## 12/07/2026
 
