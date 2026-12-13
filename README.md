@@ -583,12 +583,14 @@ The shorthand format `[lorem=X /]` defaults to generating X paragraphs.
 
 ### Using Shortcodes in Twig
 
-You can now use shortcodes in Twig templates and process them with the `|shortcodes` filter. For example:
+You can use shortcodes in Twig templates and process them with the `|shortcodes` filter. For example:
 
 ```
 {% set twig_text = "This is [size=30]bigger text[/size] and this is [color=green]green text[/color]" %}
-{{ twig_text|shortcodes }}
+{{ twig_text|shortcodes|raw }}
 ```
+
+The filter doesn't clean the text it's given, so Twig still escapes its output when the input comes from a variable. Add `|raw` when the value is trusted (theme config, page frontmatter, a string you wrote). A string literal, or the output of `|markdown`, is already treated as safe, so `{{ '[fa=cog /]'|shortcodes }}` and `{{ header.intro|markdown|shortcodes }}` work without `|raw`. Never use `|raw` on visitor input such as form fields, comments or query parameters.
 
 ### Custom Shortcodes
 
