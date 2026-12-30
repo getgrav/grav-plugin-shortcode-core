@@ -13,7 +13,11 @@ class SectionShortcode extends Shortcode
             $content = $sc->getContent();
 
             if (empty($content) && isset($page)) {
-                if ($target = $this->grav['pages']->find($page)) {
+                $target = $this->grav['pages']->find($page);
+                // A section of a page follows its page permissions, as a page collection does (Grav 2.2.49)
+                $rules = \Grav\Common\Page\PageReadRules::class;
+                $reader = $this->shortcode->getPage();
+                if ($target && (!$reader || !class_exists($rules) || $rules::mayShow($target, $reader))) {
                     if ($shortcodeObject = $target->contentMeta()['shortcodeMeta']['shortcode'][$sc->getName()][$name] ?? false) {
                         return (string) $shortcodeObject;
                     }

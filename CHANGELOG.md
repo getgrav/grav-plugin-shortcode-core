@@ -3,6 +3,7 @@
 
 1. [](#bugfix)
     * `[read-file]` follows the page rules of Grav 2.2.49: a file of another page that is unpublished or has access rules is not included. Files next to the page itself and in folders that are not pages work as before. Thanks [@SlayerSam](https://github.com/SlayerSam)
+    * `[section]` with a `page` follows the page permissions of that page, as page collections do in Grav 2.2.49
 
 # v6.2.12
 ## 12/13/2026
