@@ -52,7 +52,10 @@ class ReadFileShortcode extends Shortcode
                 return '';
             }
 
-            $contents = \Grav\Common\Helpers\FileReader::read($file);
+            // The page tells FileReader whose content names the file, so files of
+            // an unpublished or access-restricted page stay with that page.
+            // Grav older than 2.2.49 ignores the argument.
+            $contents = \Grav\Common\Helpers\FileReader::read($file, $this->shortcode->getPage());
 
             return $contents === false ? '' : $contents;
         };
